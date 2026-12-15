@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/annushka1911g-max/LEETCODE/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/annushka1911g-max/LEETCODE/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/annushka1911g-max/LEETCODE/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/annushka1911g-max/LEETCODE/tree/master/0042-trapping-rain-water) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/annushka1911g-max/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/annushka1911g-max/LEETCODE/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/annushka1911g-max/LEETCODE/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/annushka1911g-max/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/annushka1911g-max/LEETCODE/tree/master/0076-minimum-window-substring) |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/annushka1911g-max/LEETCODE/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0064-minimum-path-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/annushka1911g-max/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/annushka1911g-max/LEETCODE/tree/master/0085-maximal-rectangle) |
@@ -525,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/annushka1911g-max/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/annushka1911g-max/LEETCODE/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/annushka1911g-max/LEETCODE/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/annushka1911g-max/LEETCODE/tree/master/0051-n-queens) |
@@ -625,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/annushka1911g-max/LEETCODE/tree/master/0051-n-queens) |
 ## Reservoir Sampling
 |  |
@@ -739,4 +744,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/annushka1911g-max/LEETCODE/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
