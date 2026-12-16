@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/annushka1911g-max/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
+| [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/annushka1911g-max/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
@@ -632,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/annushka1911g-max/LEETCODE/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/annushka1911g-max/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 ## Euclidean Algorithm
 |  |
 | ------- |
