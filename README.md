@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/annushka1911g-max/LEETCODE/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/annushka1911g-max/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/annushka1911g-max/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3407-substring-matching-pattern](https://github.com/annushka1911g-max/LEETCODE/tree/master/3407-substring-matching-pattern) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/annushka1911g-max/LEETCODE/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/annushka1911g-max/LEETCODE/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 | [2747-count-zero-request-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -751,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/annushka1911g-max/LEETCODE/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Ordered Set
 |  |
 | ------- |
