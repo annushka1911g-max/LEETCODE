@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/annushka1911g-max/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/annushka1911g-max/LEETCODE/tree/master/0400-nth-digit) |
 | [0410-split-array-largest-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/annushka1911g-max/LEETCODE/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0887-super-egg-drop](https://github.com/annushka1911g-max/LEETCODE/tree/master/0887-super-egg-drop) |
 | [0897-increasing-order-search-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0897-increasing-order-search-tree) |
@@ -602,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0523-continuous-subarray-sum) |
 | [0556-next-greater-element-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0556-next-greater-element-iii) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/annushka1911g-max/LEETCODE/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0836-rectangle-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0887-super-egg-drop](https://github.com/annushka1911g-max/LEETCODE/tree/master/0887-super-egg-drop) |
 | [1201-ugly-number-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/1201-ugly-number-iii) |
