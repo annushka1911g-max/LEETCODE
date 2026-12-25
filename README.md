@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
+| [0994-rotting-oranges](https://github.com/annushka1911g-max/LEETCODE/tree/master/0994-rotting-oranges) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/annushka1911g-max/LEETCODE/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/annushka1911g-max/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1034-coloring-a-border](https://github.com/annushka1911g-max/LEETCODE/tree/master/1034-coloring-a-border) |
@@ -625,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
+| [0994-rotting-oranges](https://github.com/annushka1911g-max/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/annushka1911g-max/LEETCODE/tree/master/1034-coloring-a-border) |
 | [1254-number-of-closed-islands](https://github.com/annushka1911g-max/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1267-count-servers-that-communicate) |
@@ -767,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/annushka1911g-max/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/annushka1911g-max/LEETCODE/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/annushka1911g-max/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
