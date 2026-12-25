@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0791-custom-sort-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0791-custom-sort-string) |
+| [0811-subdomain-visit-count](https://github.com/annushka1911g-max/LEETCODE/tree/master/0811-subdomain-visit-count) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0856-score-of-parentheses](https://github.com/annushka1911g-max/LEETCODE/tree/master/0856-score-of-parentheses) |
 | [0940-distinct-subsequences-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/annushka1911g-max/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/annushka1911g-max/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0811-subdomain-visit-count](https://github.com/annushka1911g-max/LEETCODE/tree/master/0811-subdomain-visit-count) |
 | [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0523-continuous-subarray-sum) |
 | [0791-custom-sort-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0791-custom-sort-string) |
+| [0811-subdomain-visit-count](https://github.com/annushka1911g-max/LEETCODE/tree/master/0811-subdomain-visit-count) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
@@ -835,6 +838,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/annushka1911g-max/LEETCODE/tree/master/0169-majority-element) |
+| [0811-subdomain-visit-count](https://github.com/annushka1911g-max/LEETCODE/tree/master/0811-subdomain-visit-count) |
 | [1267-count-servers-that-communicate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
