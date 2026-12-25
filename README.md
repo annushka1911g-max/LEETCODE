@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/annushka1911g-max/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/annushka1911g-max/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/annushka1911g-max/LEETCODE/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/annushka1911g-max/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/annushka1911g-max/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
+| [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0897-increasing-order-search-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0289-game-of-life](https://github.com/annushka1911g-max/LEETCODE/tree/master/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/annushka1911g-max/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/annushka1911g-max/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1267-count-servers-that-communicate) |
@@ -744,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0112-path-sum) |
 | [0301-remove-invalid-parentheses](https://github.com/annushka1911g-max/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
+| [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
@@ -874,6 +878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/annushka1911g-max/LEETCODE/tree/master/1254-number-of-closed-islands) |
