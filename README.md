@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/annushka1911g-max/LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/annushka1911g-max/LEETCODE/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1882-process-tasks-using-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/annushka1911g-max/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
