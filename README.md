@@ -695,6 +695,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1837-sum-of-digits-in-base-k](https://github.com/annushka1911g-max/LEETCODE/tree/master/1837-sum-of-digits-in-base-k) |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/annushka1911g-max/LEETCODE/tree/master/2162-minimum-cost-to-set-cooking-time) |
 | [2376-count-special-integers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2376-count-special-integers) |
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
