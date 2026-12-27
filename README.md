@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0327-count-of-range-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0327-count-of-range-sum) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Heap (Priority Queue)
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0239-sliding-window-maximum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/annushka1911g-max/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/annushka1911g-max/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2336-smallest-number-in-infinite-set](https://github.com/annushka1911g-max/LEETCODE/tree/master/2336-smallest-number-in-infinite-set) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0827-making-a-large-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0835-image-overlap) |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/annushka1911g-max/LEETCODE/tree/master/0994-rotting-oranges) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/annushka1911g-max/LEETCODE/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/annushka1911g-max/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -496,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/annushka1911g-max/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0791-custom-sort-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0791-custom-sort-string) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1202-smallest-string-with-swaps](https://github.com/annushka1911g-max/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -675,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0887-super-egg-drop](https://github.com/annushka1911g-max/LEETCODE/tree/master/0887-super-egg-drop) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/annushka1911g-max/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -823,12 +828,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 ## Geometry
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/annushka1911g-max/LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/annushka1911g-max/LEETCODE/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/annushka1911g-max/LEETCODE/tree/master/0836-rectangle-overlap) |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/annushka1911g-max/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 ## Euclidean Algorithm
@@ -1013,4 +1020,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/annushka1911g-max/LEETCODE/tree/master/0319-bulb-switcher) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
