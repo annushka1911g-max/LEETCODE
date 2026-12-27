@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/annushka1911g-max/LEETCODE/tree/master/2418-sort-the-people) |
+| [2451-odd-string-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2451-odd-string-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/annushka1911g-max/LEETCODE/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2418-sort-the-people](https://github.com/annushka1911g-max/LEETCODE/tree/master/2418-sort-the-people) |
+| [2451-odd-string-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2451-odd-string-difference) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/annushka1911g-max/LEETCODE/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -581,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2336-smallest-number-in-infinite-set](https://github.com/annushka1911g-max/LEETCODE/tree/master/2336-smallest-number-in-infinite-set) |
 | [2418-sort-the-people](https://github.com/annushka1911g-max/LEETCODE/tree/master/2418-sort-the-people) |
+| [2451-odd-string-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2451-odd-string-difference) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2747-count-zero-request-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
