@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/annushka1911g-max/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/annushka1911g-max/LEETCODE/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -532,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/annushka1911g-max/LEETCODE/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annushka1911g-max/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2262-total-appeal-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
@@ -891,6 +894,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/annushka1911g-max/LEETCODE/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3035-maximum-palindromes-after-operations](https://github.com/annushka1911g-max/LEETCODE/tree/master/3035-maximum-palindromes-after-operations) |
