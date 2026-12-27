@@ -681,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1453-maximum-number-of-darts-inside-of-a-circular-dartboard](https://github.com/annushka1911g-max/LEETCODE/tree/master/1453-maximum-number-of-darts-inside-of-a-circular-dartboard) |
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2162-minimum-cost-to-set-cooking-time](https://github.com/annushka1911g-max/LEETCODE/tree/master/2162-minimum-cost-to-set-cooking-time) |
 | [2376-count-special-integers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2376-count-special-integers) |
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/annushka1911g-max/LEETCODE/tree/master/2513-minimize-the-maximum-of-two-arrays) |
@@ -808,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2162-minimum-cost-to-set-cooking-time](https://github.com/annushka1911g-max/LEETCODE/tree/master/2162-minimum-cost-to-set-cooking-time) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/annushka1911g-max/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/annushka1911g-max/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
