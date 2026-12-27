@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/annushka1911g-max/LEETCODE/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/annushka1911g-max/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 | [0409-longest-palindrome](https://github.com/annushka1911g-max/LEETCODE/tree/master/0409-longest-palindrome) |
+| [0539-minimum-time-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0791-custom-sort-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0791-custom-sort-string) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0523-continuous-subarray-sum) |
+| [0539-minimum-time-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0622-design-circular-queue](https://github.com/annushka1911g-max/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0695-max-area-of-island](https://github.com/annushka1911g-max/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/annushka1911g-max/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/annushka1911g-max/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/annushka1911g-max/LEETCODE/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/annushka1911g-max/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0791-custom-sort-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/0791-custom-sort-string) |
@@ -666,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0523-continuous-subarray-sum) |
+| [0539-minimum-time-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0556-next-greater-element-iii) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/annushka1911g-max/LEETCODE/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0672-bulb-switcher-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0672-bulb-switcher-ii) |
