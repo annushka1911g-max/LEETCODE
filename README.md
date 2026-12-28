@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/annushka1911g-max/LEETCODE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3111-minimum-rectangles-to-cover-points](https://github.com/annushka1911g-max/LEETCODE/tree/master/3111-minimum-rectangles-to-cover-points) |
+| [3115-maximum-prime-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/3115-maximum-prime-difference) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/annushka1911g-max/LEETCODE/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/annushka1911g-max/LEETCODE/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [2843-count-symmetric-integers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2843-count-symmetric-integers) |
+| [3115-maximum-prime-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/3115-maximum-prime-difference) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/annushka1911g-max/LEETCODE/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/annushka1911g-max/LEETCODE/tree/master/3360-stone-removal-game) |
@@ -788,6 +790,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/annushka1911g-max/LEETCODE/tree/master/2513-minimize-the-maximum-of-two-arrays) |
+| [3115-maximum-prime-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/3115-maximum-prime-difference) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/annushka1911g-max/LEETCODE/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/annushka1911g-max/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Simulation
@@ -1064,4 +1067,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/annushka1911g-max/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+## Primality Test
+|  |
+| ------- |
+| [3115-maximum-prime-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/3115-maximum-prime-difference) |
 <!---LeetCode Topics End-->
