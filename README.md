@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/annushka1911g-max/LEETCODE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3111-minimum-rectangles-to-cover-points](https://github.com/annushka1911g-max/LEETCODE/tree/master/3111-minimum-rectangles-to-cover-points) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/annushka1911g-max/LEETCODE/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [3035-maximum-palindromes-after-operations](https://github.com/annushka1911g-max/LEETCODE/tree/master/3035-maximum-palindromes-after-operations) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/annushka1911g-max/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3111-minimum-rectangles-to-cover-points](https://github.com/annushka1911g-max/LEETCODE/tree/master/3111-minimum-rectangles-to-cover-points) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/annushka1911g-max/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -554,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3035-maximum-palindromes-after-operations](https://github.com/annushka1911g-max/LEETCODE/tree/master/3035-maximum-palindromes-after-operations) |
+| [3111-minimum-rectangles-to-cover-points](https://github.com/annushka1911g-max/LEETCODE/tree/master/3111-minimum-rectangles-to-cover-points) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/annushka1911g-max/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/annushka1911g-max/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
