@@ -997,6 +997,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/annushka1911g-max/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/annushka1911g-max/LEETCODE/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
