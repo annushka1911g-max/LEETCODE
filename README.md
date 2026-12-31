@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/annushka1911g-max/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/annushka1911g-max/LEETCODE/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2256-minimum-average-difference) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0958-check-completeness-of-a-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1376-time-needed-to-inform-all-employees](https://github.com/annushka1911g-max/LEETCODE/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/annushka1911g-max/LEETCODE/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -469,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/annushka1911g-max/LEETCODE/tree/master/2196-create-binary-tree-from-descriptions) |
 ## Queue
 |  |
 | ------- |
@@ -608,6 +611,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/annushka1911g-max/LEETCODE/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2262-total-appeal-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
