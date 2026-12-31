@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/annushka1911g-max/LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/annushka1911g-max/LEETCODE/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/annushka1911g-max/LEETCODE/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1882-process-tasks-using-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1882-process-tasks-using-servers) |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1376-time-needed-to-inform-all-employees](https://github.com/annushka1911g-max/LEETCODE/tree/master/1376-time-needed-to-inform-all-employees) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
@@ -803,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/annushka1911g-max/LEETCODE/tree/master/0043-multiply-strings) |
 | [0289-game-of-life](https://github.com/annushka1911g-max/LEETCODE/tree/master/0289-game-of-life) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/annushka1911g-max/LEETCODE/tree/master/3360-stone-removal-game) |
@@ -1001,6 +1005,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0928-minimize-malware-spread-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0928-minimize-malware-spread-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/annushka1911g-max/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1791-find-center-of-star-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
