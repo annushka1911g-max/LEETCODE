@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2336-smallest-number-in-infinite-set](https://github.com/annushka1911g-max/LEETCODE/tree/master/2336-smallest-number-in-infinite-set) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/annushka1911g-max/LEETCODE/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/annushka1911g-max/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2418-sort-the-people](https://github.com/annushka1911g-max/LEETCODE/tree/master/2418-sort-the-people) |
 | [2451-odd-string-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2451-odd-string-difference) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/annushka1911g-max/LEETCODE/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2418-sort-the-people](https://github.com/annushka1911g-max/LEETCODE/tree/master/2418-sort-the-people) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/annushka1911g-max/LEETCODE/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -554,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/annushka1911g-max/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3035-maximum-palindromes-after-operations](https://github.com/annushka1911g-max/LEETCODE/tree/master/3035-maximum-palindromes-after-operations) |
@@ -1000,6 +1004,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1791-find-center-of-star-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/annushka1911g-max/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/annushka1911g-max/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/annushka1911g-max/LEETCODE/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 ## Least Common Multiple
 |  |
