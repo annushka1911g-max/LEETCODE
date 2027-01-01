@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/annushka1911g-max/LEETCODE/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1844-replace-all-digits-with-characters](https://github.com/annushka1911g-max/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2055-plates-between-candles](https://github.com/annushka1911g-max/LEETCODE/tree/master/2055-plates-between-candles) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annushka1911g-max/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/annushka1911g-max/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
+| [2055-plates-between-candles](https://github.com/annushka1911g-max/LEETCODE/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/annushka1911g-max/LEETCODE/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/annushka1911g-max/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/annushka1911g-max/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2055-plates-between-candles](https://github.com/annushka1911g-max/LEETCODE/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/annushka1911g-max/LEETCODE/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/annushka1911g-max/LEETCODE/tree/master/2513-minimize-the-maximum-of-two-arrays) |
@@ -937,6 +940,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/annushka1911g-max/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2055-plates-between-candles](https://github.com/annushka1911g-max/LEETCODE/tree/master/2055-plates-between-candles) |
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
