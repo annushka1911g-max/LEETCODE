@@ -436,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/annushka1911g-max/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0240-search-a-2d-matrix-ii](https://github.com/annushka1911g-max/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/annushka1911g-max/LEETCODE/tree/master/0278-first-bad-version) |
 | [0327-count-of-range-sum](https://github.com/annushka1911g-max/LEETCODE/tree/master/0327-count-of-range-sum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/annushka1911g-max/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/annushka1911g-max/LEETCODE/tree/master/0400-nth-digit) |
@@ -1096,4 +1097,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3115-maximum-prime-difference](https://github.com/annushka1911g-max/LEETCODE/tree/master/3115-maximum-prime-difference) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/annushka1911g-max/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
