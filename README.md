@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/annushka1911g-max/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/annushka1911g-max/LEETCODE/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/annushka1911g-max/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/annushka1911g-max/LEETCODE/tree/master/2409-count-days-spent-together) |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annushka1911g-max/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/annushka1911g-max/LEETCODE/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/annushka1911g-max/LEETCODE/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/annushka1911g-max/LEETCODE/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -887,6 +889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/annushka1911g-max/LEETCODE/tree/master/2162-minimum-cost-to-set-cooking-time) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/annushka1911g-max/LEETCODE/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2843-count-symmetric-integers](https://github.com/annushka1911g-max/LEETCODE/tree/master/2843-count-symmetric-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/annushka1911g-max/LEETCODE/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/annushka1911g-max/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
