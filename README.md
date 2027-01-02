@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/annushka1911g-max/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/annushka1911g-max/LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/annushka1911g-max/LEETCODE/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [1844-replace-all-digits-with-characters](https://github.com/annushka1911g-max/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/annushka1911g-max/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -627,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/annushka1911g-max/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/annushka1911g-max/LEETCODE/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/annushka1911g-max/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/annushka1911g-max/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2121-intervals-between-identical-elements](https://github.com/annushka1911g-max/LEETCODE/tree/master/2121-intervals-between-identical-elements) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/annushka1911g-max/LEETCODE/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
